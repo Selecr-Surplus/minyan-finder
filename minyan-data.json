@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-12-06",
   "note": "Minyan Finder region data.",
   "regions": [
     {
@@ -4669,7 +4669,7 @@
           "name": "Congregation Zera Abraham",
           "addr": "1560 Winona Ct",
           "url": "https://zeraabraham.com/luach-and-shul-zmanim/",
-          "verified": "2026-08-16",
+          "verified": "2026-12-06",
           "shacharis": "Sun 6:30/8:00 · M,Th 6:10(+8:00 seasonal) · T,W,F 6:20(+8:00 seasonal) · RC/fast 6:00",
           "pm": "Mincha ~15 min before sunset · Maariv 13 min after sunset"
         },
