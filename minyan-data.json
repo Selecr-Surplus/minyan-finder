@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "note": "Minyan Finder region data.",
   "regions": [
     {
@@ -2912,9 +2912,9 @@
           "name": "Ohel Yakov Congregation",
           "addr": "3200 Glen Ave, Pikesville",
           "url": "https://www.ohelyakov.org/",
-          "verified": "2026-10-11",
-          "shacharis": "Vasikin ~6:49 (wk of 10/11; 26 min before netz) · Shabbos 9:00",
-          "pm": "Sun–Thu Mincha/Maariv 6:15pm (wk of 10/11) · Fri Mincha 6:11pm (wk of 10/11)"
+          "verified": "2026-12-13",
+          "shacharis": "Vasikin ~6:53 (wk of 12/13; 26 min before netz) · Shabbos 9:00",
+          "pm": "Sun–Thu Mincha/Maariv 4:30pm (wk of 12/13) · Fri Mincha 4:30pm (12/18)"
         }
       ]
     },
@@ -2984,9 +2984,9 @@
           "name": "Bnei Ruven (Chabad/Anash community)",
           "addr": "6350 N Whipple St",
           "url": "https://www.bneiruven.org/davening",
-          "verified": "2026-08-30",
+          "verified": "2026-12-13",
           "shacharis": "Sun 7:00 & 8:00 · M–F 5:55–7:20",
-          "pm": "Mincha 7:25pm · Maariv 8:08pm (current-week, re-check periodically)"
+          "pm": "Mincha 4:10pm · Maariv 4:50pm (wk of 12/6 — confirm)"
         },
         {
           "name": "Adas Bnei Yisroel",
@@ -3048,17 +3048,17 @@
           "name": "Poalei Tzedek",
           "addr": "2801 W Albion Ave, West Ridge",
           "url": "https://www.poaliezedek.org/",
-          "verified": "2026-08-30",
+          "verified": "2026-12-13",
           "shacharis": "M–Shabbat 8:30 · Sun 8:00",
-          "pm": "Mincha/Maariv ~15 min before sunset (combined)"
+          "pm": "Mincha/Maariv ~15 min before earliest sunset of the week · Fri 15 min before sunset"
         },
         {
           "name": "Lincolnwood Jewish Congregation A.G. Beth Israel",
           "addr": "7117 N Crawford Ave, Lincolnwood",
           "url": "https://ljcagbi.org/davening/minyan-service-times/",
-          "verified": "2026-08-30",
+          "verified": "2026-12-13",
           "shacharis": "Sun 8:30 · M–F 7:00 · Shabbat 9:15",
-          "pm": "Mincha/Maariv Sun–Thu 7:20pm · Fri 7:00pm (Kabbalat Shabbat) · Shabbat 7:05pm"
+          "pm": "Sun Mincha/Maariv 4:05pm · Maariv M–Th 7:40pm · Fri 4:05pm (wk of 12/6)"
         },
         {
           "name": "Congregation Yehuda Moshe",
@@ -3128,9 +3128,9 @@
           "name": "Anshe Motele",
           "addr": "6520 N California Ave, North Park",
           "url": "https://anshemotele.org/",
-          "verified": "2026-08-30",
+          "verified": "2026-12-13",
           "shacharis": "Sun 8:00 · M,Th 6:45 · T,W 7:00 · Fri 7:00 · Shabbat 7:00/8:45",
-          "pm": "Mincha 7:15pm · Maariv 7:45pm (weekly bulletin)"
+          "pm": "Mincha 4:00pm · Maariv 4:30pm (wk of 12/13)"
         },
         {
           "name": "Sephardic Congregation (Evanston)",
@@ -3152,9 +3152,9 @@
           "name": "Kollel Toras Chesed (Skokie Community Kollel)",
           "addr": "3732 Dempster St, Skokie",
           "url": "https://www.skokiekollel.org/general-6",
-          "verified": "2026-08-30",
+          "verified": "2026-12-13",
           "shacharis": "Sun/hol 6:25/8:00 · M–F 6:25/7:40 · RC 6:15/7:30 · Shabbat 7:00/8:45",
-          "pm": "Mincha M–Th 1:30pm fixed · Maariv M–Th 9:30pm fixed"
+          "pm": "Mincha M–Th 1:30pm · Maariv M–Th 9:30pm · Sun Mincha/Maariv 15 min before sunset"
         }
       ]
     },
@@ -3328,9 +3328,9 @@
           "name": "Bais Medrash Ohr Chaim — 18 Forshay",
           "addr": "18 Forshay Rd",
           "url": "https://18forshay.com/minyanim/",
-          "verified": "2026-10-18",
-          "shacharis": "Vasikin + continuous ≈ 6:15am–12:30pm",
-          "pm": "Mincha every 15 min 1:30–7:30pm · Maariv ~5:55pm–2:00am (wk of 10/18)"
+          "verified": "2026-12-13",
+          "shacharis": "Vasikin + continuous ≈ 6:15am–11:30am",
+          "pm": "Frequent Mincha & Maariv minyanim from early afternoon into late night (Winter 2026 schedule) — see site for slots"
         },
         {
           "name": "Congregation Bais Torah",
@@ -4064,9 +4064,9 @@
           "name": "Congregation Anshe Sholom",
           "addr": "50 North Ave, New Rochelle",
           "url": "https://anshesholomnewrochelle.org/",
-          "verified": "2026-08-30",
+          "verified": "2026-12-13",
           "shacharis": "M–F 7:00 · Sun 8:00",
-          "pm": "Mincha/Maariv vary with sunset — see shul bulletin"
+          "pm": "No Sun–Thu Mincha/Maariv time posted — see shul bulletin · Fri Mincha 4:15pm (12/18)"
         },
         {
           "name": "Young Israel of Scarsdale (YIS)",
@@ -4136,9 +4136,9 @@
           "name": "Young Israel of Riverdale (YIR)",
           "addr": "4502 Henry Hudson Pkwy",
           "url": "https://yiriverdale.org/index.php?p=young-israel-riverdale-minyanim",
-          "verified": "2026-10-11",
-          "shacharis": "M–F 6:30/7:00/7:30 · Sun 7:30/8:15 · RC 6:20/7:15",
-          "pm": "Mincha/Maariv Sun–Thu 6:05pm (wk of 10/11) · late Maariv 9:00pm"
+          "verified": "2026-12-13",
+          "shacharis": "M–F 6:30/7:00/7:30 · Sun 7:30/8:15",
+          "pm": "Mincha/Maariv Sun–Thu 4:15pm (wk of 12/13) · late Maariv M–Th 8:00pm, Sun–Thu 9:00pm"
         }
       ]
     },
@@ -4216,9 +4216,9 @@
           "name": "Beth Midrash Harav • B'nai Jacob (BMHBJ)",
           "addr": "7926 Algon Ave, Rhawnhurst",
           "url": "https://bmhbj.org/current-zmanim.pdf",
-          "verified": "2026-10-11",
-          "shacharis": "Sun 8:00 · M,Th 6:20 & 7:30 · T,W,F 6:30 & 7:30 (sheet wk of 10/5) · RC/fast 6:20 & 7:30",
-          "pm": "Mincha 6:10pm (wk of 10/11); weekday Maariv not published"
+          "verified": "2026-12-13",
+          "shacharis": "Sun 8:00 · M,Th 6:20 & 7:30 · T,W,F 6:30 & 7:30 · RC/fast 6:20 & 7:30",
+          "pm": "Weekday Mincha 4:25pm (wk of 12/13); weekday Maariv not published"
         },
         {
           "name": "Chabad of Penn Wynne",
@@ -5737,9 +5737,9 @@
           "name": "Beth Tzedec Congregation",
           "addr": "1700 Bathurst St",
           "url": "https://beth-tzedec.org/pray/daily-minyan/",
-          "verified": "2026-10-18",
-          "shacharis": "8:45am daily (to 9:30)",
-          "pm": "Mincha/Maariv 6:05pm (wk of 10/18)"
+          "verified": "2026-12-13",
+          "shacharis": "8:45am (to 9:30)",
+          "pm": "Mincha/Maariv 4:30pm (posted 12/13; check shul calendar)"
         },
         {
           "name": "Beth Sholom Synagogue",
@@ -5825,9 +5825,9 @@
           "name": "Chabad Flamingo",
           "addr": "8001 Bathurst St, Thornhill",
           "url": "https://www.chabadflamingo.com/",
-          "verified": "2026-10-11",
+          "verified": "2026-12-13",
           "shacharis": "M–F early 6:35–6:40 & regular 8:00 · Sun 8:00 & 9:15",
-          "pm": "Mincha/Maariv 6:00pm in Oct · 4:30pm Nov–Dec after clock change (seasonal)"
+          "pm": "Mincha/Maariv 4:30pm (Nov–Dec, after clock change)"
         }
       ]
     },
@@ -6071,9 +6071,9 @@
           "name": "Congregation B'nai Torah",
           "addr": "6510 Hoover Rd",
           "url": "https://www.btorahindy.org/service-times/",
-          "verified": "2026-10-18",
-          "shacharis": "Sun 8:30 · M–F 7:00 (wk of 10/18; 7:05 from 10/26) · Shabbat 9:00",
-          "pm": "Mincha 6:40pm Sun–Fri (wk of 10/18; 6:30pm wk of 10/25) · monthly PDF on site"
+          "verified": "2026-12-13",
+          "shacharis": "Sun 8:30 · M,Th 6:50 · T,W,F 7:00 (wk of 12/13) · Shabbat 9:00",
+          "pm": "Mincha 5:05pm Sun–Fri (wk of 12/13; 5:10pm from 12/27) · monthly PDF on site"
         }
       ]
     },
