@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "note": "Minyan Finder region data.",
   "regions": [
     {
@@ -3384,7 +3384,7 @@
           "name": "Knesses Yisroel (New Hempstead)",
           "addr": "698 Union Rd",
           "url": "https://ckynh.org/",
-          "verified": "2026-07-26",
+          "verified": "2026-12-20",
           "shacharis": null,
           "pm": "Full Mincha/Maariv & Shabbos schedule published as PDFs on site"
         },
@@ -4677,7 +4677,7 @@
           "name": "Aish of the Rockies",
           "addr": "9550 E Belleview Ave, Greenwood Village",
           "url": "https://aishrockies.org/",
-          "verified": "2026-08-16",
+          "verified": "2026-12-20",
           "shacharis": "Sun 8:00 · M,Th 6:45 · T,W,F 7:00",
           "pm": "Mincha/Maariv 15 min before Plag (summer) / 15 min before sunset (winter)"
         },
@@ -5448,7 +5448,7 @@
           "name": "New Springville Jewish Center",
           "addr": "120 Saxon Ave",
           "url": "https://www.newspringvillejc.org",
-          "verified": "2026-08-16",
+          "verified": "2026-12-20",
           "shacharis": "Sun 8:20 · M–F 6:30 · Shabbos 9:15",
           "pm": "Mincha/Maariv change weekly — see shul's posted calendar"
         }
